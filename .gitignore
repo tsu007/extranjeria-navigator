@@ -1,0 +1,5 @@
+__pycache__/
+*.py[cod]
+# Private case files must never be committed
+*.case.json
+cases/

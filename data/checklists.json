@@ -1,0 +1,64 @@
+{
+  "_note": "Items are copied from the pilot dossiers named in 'module'. Do not add an item here that is not in the dossier. tests/test_navigator.py checks that each module exists and that 'verified' matches its Verification date.",
+  "student_extension": {
+    "title": "Student stay authorization extension (prórroga)",
+    "module": "references/student-extension-granada.md",
+    "verified": "2026-12-21",
+    "source": "Ministry information sheet Hoja 1 (studies, family members and extension)",
+    "items": [
+      ["Valid passport or travel document, recognized in Spain, with at least one year of validity", "Required"],
+      ["Evidence of sufficient financial means for the requested period and return", "Required"],
+      ["Evidence of health insurance", "Required"],
+      ["Evidence of admission to an eligible institution and payment of registration/enrolment rights", "Required"],
+      ["Proof of payment of the relevant application fee (amount and form: confirm on the live filing workflow; not the TIE 790/012 fee)", "Confirm with authority"],
+      ["Any further evidence for the specific study category or individual case", "Conditional"]
+    ],
+    "reminders": [
+      "Address the extension to the Oficina de Extranjería of the province that granted the initial authorization, even after a move.",
+      "File electronically (Mercurio) and keep the complete receipt and timestamp.",
+      "The later TIE card is a separate step at the competent police service for the place of residence."
+    ]
+  },
+  "tie_card": {
+    "title": "TIE card (initial issue / after a favourable resolution)",
+    "module": "references/nie-tie-granada.md",
+    "verified": "2026-12-21",
+    "source": "Policía Nacional electronic office (EX-17, Modelo 790 Código 012)",
+    "items": [
+      ["EX-17 completed and signed", "Required"],
+      ["Original valid passport/travel document and required copy", "Required"],
+      ["Favorable resolution or evidence of the relevant authorization", "Conditional"],
+      ["Modelo 790 Código 012 payment receipt, using the correct fee category", "Confirm with authority"],
+      ["Recent photograph meeting official ID photo requirements", "Required"],
+      ["Appointment confirmation, if the local procedure requires an appointment", "Conditional"],
+      ["Any additional document specifically requested by the relevant police unit", "Conditional"]
+    ],
+    "reminders": [
+      "Request the TIE personally within the one-month period that applies to the case.",
+      "Check the live appointment category and competent police unit; do not assume the Oficina de Extranjería address.",
+      "An unavailable appointment does not, by this dossier, suspend the deadline: keep dated evidence and ask the competent police service for instructions."
+    ]
+  },
+  "arraigo_sociolaboral": {
+    "title": "Arraigo sociolaboral",
+    "module": "references/arraigo-sociolaboral-granada.md",
+    "verified": "2026-12-21",
+    "source": "Ministry information sheet Hoja 29",
+    "items": [
+      ["Official application form EX-10, completed and signed", "Required"],
+      ["Complete copy of passport, travel document or registration certificate", "Required"],
+      ["Evidence of continuous presence in Spain for at least two years", "Required"],
+      ["Criminal-record certificate(s) from the relevant countries for the five years before entry into Spain", "Required"],
+      ["Signed employment contract(s) meeting the legal requirements", "Required"],
+      ["Employer/company documents, including tax identification and company documentation", "Conditional"],
+      ["Evidence of employer solvency (tax declarations or company employment-history report)", "Required"],
+      ["Professional qualification/recognition documents where the occupation is regulated", "Conditional"],
+      ["Sworn translation and legalization/apostille of foreign documents, per issuing country and treaty", "Conditional"],
+      ["Modelo 790 Código 052, epigraph 2.3.1 (check the live amount; payable within ten working days of filing)", "Confirm with authority"]
+    ],
+    "reminders": [
+      "Screen asylum history, current/pending authorizations, contract hours and wage, and employer compliance before treating this route as viable.",
+      "File at the Oficina de Extranjería of the province of domicile, or electronically through Mercurio."
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "es": {
+    "legal_notice": "Esta herramienta ofrece información procedimental general, no asesoramiento jurídico. No crea una relación abogado-cliente. Confirme los requisitos con la Administración competente o con un abogado/a especializado/a en extranjería.",
+    "unverified": "No se ha podido verificar este requisito en una fuente oficial vigente; no lo trate como definitivo.",
+    "escalation": "Por el posible impacto jurídico o la existencia de un plazo, consulte urgentemente con un abogado/a especializado/a en extranjería."
+  },
+  "en": {
+    "legal_notice": "This tool provides general procedural information, not legal advice. It does not create an attorney-client relationship. Confirm requirements with the competent administration or a qualified Spanish immigration lawyer.",
+    "unverified": "This requirement has not been verified against a current official source; do not treat it as definitive.",
+    "escalation": "Because of the potential legal consequences or running deadline, seek prompt advice from a qualified Spanish immigration lawyer."
+  },
+  "fr": {
+    "legal_notice": "Cet outil fournit des informations procédurales générales et non des conseils juridiques. Il ne crée aucune relation avocat-client. Confirmez les exigences auprès de l'administration compétente ou d'un avocat spécialisé en droit des étrangers en Espagne.",
+    "unverified": "Cette exigence n'a pas été vérifiée auprès d'une source officielle à jour ; ne la considérez pas comme définitive.",
+    "escalation": "En raison des conséquences juridiques possibles ou d'un délai en cours, consultez rapidement un avocat spécialisé en droit des étrangers en Espagne."
+  },
+  "ar": {
+    "legal_notice": "تقدم هذه الأداة معلومات إجرائية عامة وليست استشارة قانونية، ولا تنشئ علاقة محامٍ وموكّل. يجب تأكيد المتطلبات لدى الإدارة المختصة أو محامٍ مؤهل ومتخصص في شؤون الهجرة في إسبانيا.",
+    "unverified": "لم يتم التحقق من هذا الشرط من مصدر رسمي حديث؛ لا تعتبره نهائياً.",
+    "escalation": "نظراً للعواقب القانونية المحتملة أو لاحتمال سريان مهلة قانونية، اطلب سريعاً المشورة من محامٍ مؤهل ومتخصص في شؤون الهجرة في إسبانيا."
+  }
+}

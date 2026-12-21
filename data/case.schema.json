@@ -1,0 +1,73 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Extranjeria Navigator Case",
+  "description": "Private local case record. Store only dates and facts needed for the procedure; never passport/NIE numbers, full addresses, credentials or bank details.",
+  "type": "object",
+  "required": [
+    "language",
+    "objective"
+  ],
+  "properties": {
+    "language": {
+      "description": "Conversation language. Maintained pilot guidance is Spanish/English; fr/ar answers must say translations are not reviewed or official.",
+      "type": "string",
+      "enum": ["es", "en", "fr", "ar"]
+    },
+    "objective": {
+      "type": "string",
+      "minLength": 1
+    },
+    "procedure": {
+      "description": "Pilot procedure, once identified. 'other' means outside the verified pilot.",
+      "type": "string",
+      "enum": ["student_extension", "tie_card", "nie_assignment", "arraigo_sociolaboral", "denial_or_notification", "other", "unknown"]
+    },
+    "nationality": {"type": "string"},
+    "current_country": {"type": "string"},
+    "province": {
+      "description": "Province of current residence in Spain.",
+      "type": "string"
+    },
+    "municipality": {"type": "string"},
+    "initial_authorization_province": {
+      "description": "Province that granted the initial authorization. Controls the destination of a student extension.",
+      "type": ["string", "null"]
+    },
+    "authorization_granted_before_2025_05_20": {
+      "description": "Whether the original authorization predates RD 1155/2024 entering into force (transitional rules).",
+      "type": ["boolean", "null"]
+    },
+    "current_status": {"type": "string"},
+    "document_type": {"type": "string"},
+    "expiry_date": {
+      "type": ["string", "null"],
+      "format": "date"
+    },
+    "notification_date": {
+      "type": ["string", "null"],
+      "format": "date"
+    },
+    "application_state": {
+      "type": "string",
+      "enum": ["not_started", "pending", "approved", "denied", "unknown"]
+    },
+    "minor_involved": {"type": "boolean"},
+    "notes": {"type": "string"},
+    "case_log": {
+      "description": "Entries appended by `navigator.py case-log`.",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["date", "event", "status"],
+        "properties": {
+          "date": {"type": "string", "format": "date"},
+          "event": {"type": "string", "minLength": 1},
+          "task": {"type": ["string", "null"]},
+          "status": {"type": "string", "enum": ["open", "logged", "done"]}
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

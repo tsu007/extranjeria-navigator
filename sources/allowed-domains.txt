@@ -1,0 +1,17 @@
+# Official domains this skill treats as primary sources. A host matches if it
+# equals an entry or is a subdomain of it (www.boe.es matches boe.es).
+# `navigator.py source-audit` flags URLs in the pilot modules on any other host.
+# Keep in sync with sources/official-source-register.md.
+boe.es
+inclusion.gob.es
+sede.administracionespublicas.gob.es
+administracion.gob.es
+policia.es
+sede.policia.gob.es
+mjusticia.gob.es
+seg-social.es
+fnmt.es
+sede.fnmt.gob.es
+clave.gob.es
+# EU context only (see the register); never a substitute for Spanish law.
+europa.eu
