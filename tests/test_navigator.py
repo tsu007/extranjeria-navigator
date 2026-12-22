@@ -196,9 +196,9 @@ class TriageTests(unittest.TestCase):
 
 class SourceAuditTests(unittest.TestCase):
     def test_repository_passes_on_its_verification_date(self):
-        findings, active, _ = nav.audit(today=dt.date(2026, 12, 21))
+        findings, active, _ = nav.audit(today=dt.date(2026, 12, 22))
         self.assertEqual(findings, [])
-        self.assertEqual(active, 4)
+        self.assertEqual(active, 11)
 
     def test_flags_stale_and_bad_urls(self):
         findings, _, _ = nav.audit(today=dt.date(2027, 6, 1))

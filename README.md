@@ -4,9 +4,10 @@
 
 A multilingual, source-first procedural navigator for people dealing with Spanish immigration and related administrative paperwork.
 
-**Release focus:** Granada pilot · Spanish source language + English explanations (V1.3).  
+**Release focus:** Granada pilot · Spanish source language + English explanations (V1.5).  
 **Long-term scope:** Spain-wide · Spanish / English / French / Arabic.  
-**V1 verified procedures:** student authorization extension, NIE/TIE documentation, and arraigo sociolaboral.
+**V1 verified procedures:** student authorization extension, NIE/TIE documentation, and arraigo sociolaboral.  
+**V1.4–V1.5 additions (source-checked, not yet independently reviewed):** answering a requerimiento, after filing, proof of studies and funds, student work, after graduation, travel during an extension, and denials (orientation only).
 
 > This project provides procedural information, not legal advice. It does not create an attorney-client relationship and cannot replace advice from a qualified Spanish immigration lawyer (abogado/a de extranjería) or confirmation from the competent administration.
 
@@ -23,7 +24,7 @@ A multilingual, source-first procedural navigator for people dealing with Spanis
 
 ## Important legal-maintenance note
 
-Spanish immigration law and administrative procedures change. The first verified release is intentionally limited to three procedures and the Granada local layer. Other routes and provinces remain `needs_review`; the project does **not** claim that every route, fee, deadline, form, or local office detail has been verified. Before using a procedure-specific answer, verify the current consolidated legal text, transitional provisions, current official procedure page, form and fee with the competent authority. Each maintained procedure should record its last verification date and source URLs.
+Spanish immigration law and administrative procedures change. The first verified release is intentionally limited to three procedures and the Granada local layer; V1.4–V1.5 add modules around the student extension. Other routes and provinces remain `needs_review`; the project does **not** claim that every route, fee, deadline, form, or local office detail has been verified. Before using a procedure-specific answer, verify the current consolidated legal text, transitional provisions, current official procedure page, form and fee with the competent authority. Each maintained procedure should record its last verification date and source URLs.
 
 Royal Decree 1155/2024 approved the current Immigration Regulation and entered into force on 20 May 2025, subject to its provisions and transitional rules. Always check the consolidated BOE text and later amendments rather than relying on this summary.
 
@@ -40,7 +41,7 @@ python3 $N case-log ~/extranjeria-cases/my-case.json --event "Submitted applicat
 python3 $N document-triage redacted-notification.txt
 ```
 
-To create a private case file, copy `examples/sample_case.json` to a folder **outside** the skill (for example `~/extranjeria-cases/`) and replace the fictional values. Set `procedure` (`student_extension`, `tie_card`, `arraigo_sociolaboral`) to get that dossier's checklist. `case-log` refuses to write inside the skill folder, so personal data is never shared or committed with it. Do not commit personal documents, passport numbers, NIEs, addresses, or sensitive case details to a public repository.
+To create a private case file, copy `examples/sample_case.json` to a folder **outside** the skill (for example `~/extranjeria-cases/`) and replace the fictional values. Set `procedure` (`student_extension`, `tie_card`, `arraigo_sociolaboral`, `job_search_residence`, `return_authorization`) to get that dossier's checklist. `case-log` refuses to write inside the skill folder, so personal data is never shared or committed with it. Do not commit personal documents, passport numbers, NIEs, addresses, or sensitive case details to a public repository.
 
 ## Tests
 
@@ -88,10 +89,11 @@ For denials, appeals, asylum/international protection, expulsion, detention, cri
 
 - Pilot jurisdiction: Granada, Andalucía.
 - Verified modules: student authorization extension; NIE/TIE distinction and TIE card process; arraigo sociolaboral.
+- Added in V1.4–V1.5: seven student-journey and notification modules. Points not confirmed in the BOE are marked in each module and in `sources/verification-log.md`. No scenario run has been done on them yet.
 - Other topic files are placeholders and must not be used as authoritative procedural guidance.
 - User-facing procedural explanations: Spanish and English only in this release. French and Arabic are roadmap languages, not verified translations yet.
 - The three core scenarios and TIE appointment-conflict regression are manually scored in `tests/three-case-validation.md`. These are specification-level tests, not automated live Claude Code runs.
-- Do not expand coverage until independent review of actual skill transcripts confirms the routing and legal explanations.
+- Do not expand coverage further until independent review of actual skill transcripts confirms the routing and legal explanations.
 
 ## Contributing
 

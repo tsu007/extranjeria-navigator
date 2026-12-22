@@ -30,6 +30,13 @@ ACTIVE_MODULES = (
     "references/nie-tie-granada.md",
     "references/arraigo-sociolaboral-granada.md",
     "locations/granada.md",
+    "references/requerimiento-response.md",
+    "references/student-after-filing.md",
+    "references/student-studies-funds.md",
+    "references/student-work.md",
+    "references/after-graduation.md",
+    "references/travel-during-extension.md",
+    "references/denials-appeals.md",
 )
 # Background files that are not procedure placeholders.
 SUPPORT_MODULES = ("references/README.md", "references/glossary.md", "references/current-regulatory-context.md")

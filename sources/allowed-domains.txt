@@ -10,6 +10,12 @@ policia.es
 sede.policia.gob.es
 mjusticia.gob.es
 seg-social.es
+seg-social.gob.es
+# Official guidance on counting administrative time limits only.
+sede.defensa.gob.es
+mptmd.gob.es
+interior.gob.es
+exteriores.gob.es
 fnmt.es
 sede.fnmt.gob.es
 clave.gob.es
