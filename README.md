@@ -9,6 +9,8 @@ A multilingual, source-first procedural navigator for people dealing with Spanis
 **V1 verified procedures:** student authorization extension, NIE/TIE documentation, and arraigo sociolaboral.  
 **V1.4–V1.5 additions (source-checked, not yet independently reviewed):** answering a requerimiento, after filing, proof of studies and funds, student work, after graduation, travel during an extension, and denials (orientation only).
 
+> **Independent review needed.** The V1.4–V1.5 modules were checked against official sources where possible, but no qualified immigration professional has reviewed them. Points not confirmed in the BOE are marked in each module. Confirm everything with the competent authority or a lawyer before relying on it. Reviews and corrections are welcome.
+
 > This project provides procedural information, not legal advice. It does not create an attorney-client relationship and cannot replace advice from a qualified Spanish immigration lawyer (abogado/a de extranjería) or confirmation from the competent administration.
 
 ## What is included
@@ -93,7 +95,7 @@ For denials, appeals, asylum/international protection, expulsion, detention, cri
 - Other topic files are placeholders and must not be used as authoritative procedural guidance.
 - User-facing procedural explanations: Spanish and English only in this release. French and Arabic are roadmap languages, not verified translations yet.
 - The three core scenarios and TIE appointment-conflict regression are manually scored in `tests/three-case-validation.md`. These are specification-level tests, not automated live Claude Code runs.
-- Do not expand coverage further until independent review of actual skill transcripts confirms the routing and legal explanations.
+- Coverage was expanded in V1.4–V1.5 before independent review. The new modules, and actual skill transcripts using them, still need to be independently reviewed to confirm the routing and legal explanations.
 
 ## Contributing
 
