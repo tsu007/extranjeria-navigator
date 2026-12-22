@@ -9,6 +9,7 @@
       ["Valid passport or travel document, recognized in Spain, with at least one year of validity", "Required"],
       ["Evidence of sufficient financial means for the requested period and return", "Required"],
       ["Evidence of health insurance", "Required"],
+      ["If relying on public cover through work: INSS certificate, signed contract and proof of current Social Security alta", "Conditional"],
       ["Evidence of admission to an eligible institution and payment of registration/enrolment rights", "Required"],
       ["Proof of payment of the relevant application fee (amount and form: confirm on the live filing workflow; not the TIE 790/012 fee)", "Confirm with authority"],
       ["Any further evidence for the specific study category or individual case", "Conditional"]
@@ -59,6 +60,78 @@
     "reminders": [
       "Screen asylum history, current/pending authorizations, contract hours and wage, and employer compliance before treating this route as viable.",
       "File at the Oficina de Extranjería of the province of domicile, or electronically through Mercurio."
+    ]
+  },
+  "job_search_residence": {
+    "title": "Job search or business project after studies",
+    "module": "references/after-graduation.md",
+    "verified": "2026-12-22",
+    "source": "Ministry information sheet Hoja 20",
+    "items": [
+      [
+        "Form EX-26, completed and signed",
+        "Required"
+      ],
+      [
+        "Passport valid for at least one year",
+        "Required"
+      ],
+      [
+        "Proof of a university degree",
+        "Required"
+      ],
+      [
+        "Declaration of sufficient funds",
+        "Required"
+      ],
+      [
+        "Proof of health insurance",
+        "Required"
+      ],
+      [
+        "Criminal-record certificate, if the student authorization lasted under six months",
+        "Conditional"
+      ],
+      [
+        "Fee, Modelo 790 Código 052 (epigraph and amount: check live)",
+        "Confirm with authority"
+      ]
+    ],
+    "reminders": [
+      "File within the 60 calendar days before expiry; later filing may lead to a sanction.",
+      "This authorization does not allow work."
+    ]
+  },
+  "return_authorization": {
+    "title": "Return authorization (autorización de regreso)",
+    "module": "references/travel-during-extension.md",
+    "verified": "2026-12-22",
+    "source": "Policía Nacional and Ministerio del Interior",
+    "items": [
+      [
+        "Form EX-13, original and copy",
+        "Required"
+      ],
+      [
+        "Valid passport or travel document",
+        "Required"
+      ],
+      [
+        "Stay authorization and proof that the extension was filed in time",
+        "Required"
+      ],
+      [
+        "Modelo 790 Código 012 payment receipt (check the live amount)",
+        "Required"
+      ],
+      [
+        "Proof of the need to travel, if asking for priority",
+        "Conditional"
+      ]
+    ],
+    "reminders": [
+      "Entry is only through authorized Spanish border posts.",
+      "Answer any pending requerimiento before travelling."
     ]
   }
 }

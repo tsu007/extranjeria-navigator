@@ -40,6 +40,26 @@ The Ministry information sheet lists:
 
 The exact evidence required can depend on the study category and individual case. Check the current information sheet and any relevant implementation instruction. Do not turn the list into a universal guarantee of completeness.
 
+## 4a. Health insurance: public cover through work, or private
+
+**Section checked:** 2026-12-22
+
+**Public cover through a job**
+- The Ministry's criteria state that, when the holder works under article 57 of RD 1155/2024, registration (alta) with Social Security meets the medical-insurance requirement (art. 57.5).
+- The INSS "Documento acreditativo del derecho a asistencia sanitaria pública" proves the right to public healthcare. It does not by itself prove current employment.
+- A requerimiento for a student extension may ask for the INSS certificate **together with** an employment contract in alta, of at most 30 hours a week. Requests vary: follow the user's own notice.
+- Suggested set: INSS certificate, complete signed contract, and, as supporting proof of alta, the "Informe de situación actual del trabajador" or vida laboral from Import@ss. Label the last item as helpful unless the notice requires it.
+- Check: currently in alta, hours, start date, permanent or fixed-term, and the same data in every document. If the contract ends before the requested stay, or the job may end, say that cover could lapse and suggest confirming whether private insurance is needed.
+- The 30-hour weekly limit (art. 57.2) was read only in a non-official reproduction. Confirm in the BOE before relying on it.
+
+**Private insurance** (Ministry criteria)
+- Insurer listed by the Dirección General de Seguros y Fondos de Pensiones.
+- Cover similar to the basic National Health System package, with no co-payments, reimbursements or waiting periods.
+- If cover is capped, the cap is at least EUR 30,000.
+- In force for the whole authorization.
+
+**Sources:** Ministry criteria: https://inclusion.gob.es/documents/d/migraciones/criterios-interpretativos (stored copy dated 2026-10-27); RD 1155/2024 art. 57: https://www.boe.es/eli/es/rd/2024/11/19/1155/con (could not be opened 2026-12-22); INSS certificate service: https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/Asistencia+Sanitaria/202044; work-status report: https://portal.seg-social.gob.es/wps/portal/importass/importass/Categorias/Vida+laboral+e+informes
+
 ## 5. Filing channel and competent office
 
 - The Ministry sheet states that the extension is submitted electronically by the foreign national or representative.
@@ -82,5 +102,7 @@ Escalate to a qualified immigration lawyer if the person has already expired, ha
 | Subsequent TIE location | Competent police service for place of residence | Ministry Hoja 1 | 2026-12-21 |
 | Evidence list | Passport, means, insurance, admission/enrolment, fee receipt | Ministry Hoja 1 | 2026-12-21 |
 | Resolution period | 1 month; negative silence per Ministry sheet | Ministry Hoja 1 | 2026-12-21 |
+| Insurance met by Social Security alta (art. 57.5) | Yes, when working under art. 57 | Ministry criteria (stored copy of 2026-10-27) | 2026-12-22 |
+| 30-hour weekly work limit (art. 57.2) | Needs confirmation in BOE | Non-official reproduction only | 2026-12-22 |
 | Exact application fee | Not verified in this dossier | Must verify live form | Not verified |
 | Exact form model for every legacy/current case | Not verified universally | Must verify live workflow | Not verified |

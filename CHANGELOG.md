@@ -1,5 +1,16 @@
 # Changelog
 
+## V1.5 — 2026-12-22
+- Added modules: after filing, studies and funds, student work, after graduation, travel during an extension.
+- Rewrote `references/denials-appeals.md` as sourced orientation; lawyer referral stays mandatory.
+- Added checklists and case types for job-search residence and return authorization.
+- Recorded the 10-calendar-day rule for unopened electronic notices.
+
+## V1.4 — 2026-12-22
+- Added requerimiento triage, `references/requerimiento-response.md` and `templates/requerimiento-reply.md`; a document request is no longer handled as a denial.
+- Added section 4a (public cover through work, private insurance) to the student-extension dossier and a matching checklist item.
+- Added Social Security and time-limit guidance sources to the register and domain list; `source-audit` covers the new module.
+
 ## V1.3 — 2026-12-21
 No new procedure, province or language. Legal content of the dossiers is unchanged except where noted.
 

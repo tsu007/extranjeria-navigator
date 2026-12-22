@@ -1,6 +1,6 @@
 ---
 name: extranjeria-navigator
-description: Source-first procedural guidance for Spanish immigration paperwork (extranjería), with a verified Granada pilot for student-stay extensions, NIE/TIE cards and arraigo sociolaboral. Use when someone asks about NIE, TIE, student, work or family residence, renewals, arraigo, nationality, empadronamiento, extranjería forms, fees, citas, deadlines, denials or appeals in Spain.
+description: Source-first procedural guidance for Spanish immigration paperwork (extranjería), with a verified Granada pilot for student-stay extensions, NIE/TIE cards and arraigo sociolaboral. Use when someone asks about NIE, TIE, student, work or family residence, renewals, arraigo, nationality, empadronamiento, extranjería forms, fees, citas, deadlines, requerimientos, case status, travel during a renewal, student work, job-search permits, denials or appeals in Spain.
 ---
 
 # Extranjería Navigator
@@ -36,6 +36,13 @@ Only these are researched pilot procedures:
 | NIE assignment and TIE card | `references/nie-tie-granada.md` |
 | Arraigo sociolaboral | `references/arraigo-sociolaboral-granada.md` |
 | Granada office directory | `locations/granada.md` |
+| Answering a document request (requerimiento) in a pending case | `references/requerimiento-response.md` |
+| After filing: status, notifications, silence, next step to the TIE | `references/student-after-filing.md` |
+| Proof of studies and funds for a student extension | `references/student-studies-funds.md` |
+| Working while on a student stay | `references/student-work.md` |
+| After graduation: work permit or job search | `references/after-graduation.md` |
+| Travel while an extension is pending | `references/travel-during-extension.md` |
+| Denials and appeals (orientation only, with lawyer referral) | `references/denials-appeals.md` |
 
 Outside the pilot:
 - **Another province:** the national rules in the dossiers still apply, but never give the Granada office, address or local practice. Point to the official directory and appointment portal for that province.
@@ -56,7 +63,13 @@ Ask one question at a time, starting with the one that changes the route:
 - **NIE:** why the NIE is needed and whether one has already been assigned. An NIE does not regularize status.
 - **TIE:** what was granted and the date of notification (the one-month period runs from the trigger in the dossier).
 - **Arraigo sociolaboral:** whether the person has ever applied for international protection, and when it was finally resolved. Two years plus a job offer is never enough to conclude eligibility.
-- **Denial or notification:** see Denial / notification triage. Ask nothing else first.
+- **After filing:** what the status page or notice says exactly, then the filing date.
+- **Studies and funds:** credits enrolled out of credits remaining.
+- **Student work:** total weekly hours across all jobs.
+- **After graduation:** whether the degree has been obtained and whether there is a job offer.
+- **Travel:** whether the authorization has expired, then the travel dates.
+- **Requerimiento (document request):** the notification date, unless the notice or user already gives it. See Requerimiento triage.
+- **Denial or other adverse notification:** see Denial / notification triage. Ask nothing else first.
 
 ## Deadline-versus-appointment conflict (TIE)
 When a one-month TIE application deadline applies but no appointment is available:
@@ -66,8 +79,18 @@ When a one-month TIE application deadline applies but no appointment is availabl
 - Do **not** claim that an appointment search, email, phone call, or unavailable slot automatically suspends the deadline or legally counts as filing. Do not invent a workaround or guarantee protection from consequences.
 - If the deadline is imminent or has passed, recommend prompt advice from a qualified immigration lawyer and keep the user focused on the earliest verifiable official route.
 
+## Requerimiento triage
+A requerimiento asks for documents while the case is still open; it is not a denial. Load `references/requerimiento-response.md` plus the dossier for the procedure, then:
+1. Read the notice first. List every item it asks for, including brackets and footnotes, and compare it with what the user already has.
+2. Answer the user's question in the first line: correct, missing or incomplete.
+3. Give the documents to file, the channel named in the notice and the deadline as stated. Any calculated last day is a labelled estimate.
+4. For health insurance in a student extension, use section 4a of `references/student-extension-granada.md`.
+5. Offer the short Spanish text in `templates/requerimiento-reply.md`.
+
+If the notice also denies, archives or orders something, or the period may have passed, use the denial triage below.
+
 ## Denial / notification triage
-If the user reports a denial or adverse formal decision, stop routine eligibility guidance. Ask for (1) the date the notification was made available/received and (2) the exact operative/dispositive part and remedies section, with personal identifiers redacted. Do not calculate a deadline, choose a remedy, or draft an appeal strategy from a paraphrase. Urge immediate qualified legal review because deadlines may be running. Use `templates/denial-triage.md`.
+If the user reports a denial or adverse formal decision, stop routine eligibility guidance. Ask for (1) the date the notification was made available/received and (2) the exact operative/dispositive part and remedies section, with personal identifiers redacted. Do not calculate a deadline, choose a remedy, or draft an appeal strategy from a paraphrase. Urge immediate qualified legal review because deadlines may be running. Use `templates/denial-triage.md` and `references/denials-appeals.md`. General appeal routes may be explained only as orientation; the appeal instructions in the user's own decision control.
 
 ## High-risk escalation
 Promptly recommend a qualified immigration lawyer for:
@@ -96,16 +119,16 @@ Where cost is a concern, mention that free legal aid (asistencia jurídica gratu
 Keep the first reply short when facts are missing: answer what can safely be answered, then ask the one most important question.
 
 ## References
-**Pilot dossiers** (procedure guidance): the four files in the scope table above.
+**Pilot dossiers** (procedure guidance): the files in the scope table above. Load only those the question needs.
 
 **Supporting files:**
 - `references/current-regulatory-context.md` (legal framework entry points)
 - `references/glossary.md` (ES/EN/FR/AR terms)
 - `sources/official-source-register.md`, `sources/verification-policy.md`, `sources/allowed-domains.txt`
 - `locations/spain-jurisdiction.md` (how to find the competent office in any province)
-- `templates/action-plan.md`, `templates/document-checklist.md`, `templates/denial-triage.md`
+- `templates/action-plan.md`, `templates/document-checklist.md`, `templates/denial-triage.md`, `templates/requerimiento-reply.md`
 
-**Background only, not verified** (never quote as current instructions): `references/immigration-basics.md`, `nie-tie.md`, `student-residency.md`, `work-residency.md`, `family-routes.md`, `renewals-modifications.md`, `nationality-long-term.md`, `denials-appeals.md`, `administrative-prerequisites.md`, `documents-translations-fees.md` (all in `references/`).
+**Background only, not verified** (never quote as current instructions): `references/immigration-basics.md`, `nie-tie.md`, `student-residency.md`, `work-residency.md`, `family-routes.md`, `renewals-modifications.md`, `nationality-long-term.md`, `administrative-prerequisites.md`, `documents-translations-fees.md` (all in `references/`).
 
 Do not invent local office addresses, appointment availability or provincial practices.
 
@@ -121,6 +144,6 @@ python3 ~/.claude/skills/extranjeria-navigator/src/navigator.py source-audit
 ```
 
 - Case files hold personal data: keep them outside the skill folder (the CLI refuses to write inside it), and only create one if the user asks to track their case.
-- `checklist` uses the pilot dossier's list when the case has `procedure` set (`student_extension`, `tie_card`, `arraigo_sociolaboral`).
+- `checklist` uses the pilot dossier's list when the case has `procedure` set (`student_extension`, `tie_card`, `arraigo_sociolaboral`, `job_search_residence`, `return_authorization`).
 - `document-triage` is keyword-only. It warns if the text still contains NIE/DNI/IBAN-like identifiers; ask the user to redact them.
 - Run `source-audit` before relying on a dossier; it flags dossiers older than 90 days.

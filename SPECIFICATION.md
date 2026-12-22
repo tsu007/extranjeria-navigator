@@ -1,6 +1,6 @@
 # Technical Specification — Extranjería Navigator
 
-**Version:** 1.3  
+**Version:** 1.5  
 **Product type:** Claude Code skill + local, read-only Python helper  
 **Geographic scope:** All of Spain  
 **Languages:** Spanish (ES), English (EN), French (FR), Arabic (AR)  
@@ -182,6 +182,9 @@ Case-level intake and routing rules for student extensions, arraigo sociolaboral
 
 ### V1.3
 Quality release without new scope: valid and consistent schema, procedure-specific checklists drawn from the dossiers, freshness and domain checks in the source audit, identifier warnings in document triage, and automated tests.
+
+### V1.4–V1.5
+Requerimiento handling, public insurance through work, and student-journey modules (after filing, studies and funds, work, after graduation, travel, denials orientation). Independent legal review and scenario runs are still pending.
 
 ### V2
 Document extraction with redaction-first workflow, deadline tracking and user-controlled local case folders.

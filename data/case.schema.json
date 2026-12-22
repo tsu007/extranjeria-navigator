@@ -20,7 +20,7 @@
     "procedure": {
       "description": "Pilot procedure, once identified. 'other' means outside the verified pilot.",
       "type": "string",
-      "enum": ["student_extension", "tie_card", "nie_assignment", "arraigo_sociolaboral", "denial_or_notification", "other", "unknown"]
+      "enum": ["student_extension", "tie_card", "nie_assignment", "arraigo_sociolaboral", "job_search_residence", "return_authorization", "denial_or_notification", "other", "unknown"]
     },
     "nationality": {"type": "string"},
     "current_country": {"type": "string"},

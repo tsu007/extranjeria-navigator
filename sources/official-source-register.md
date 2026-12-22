@@ -15,6 +15,11 @@
 | Administracion.gob.es | Public administration directory and procedure information | https://administracion.gob.es/ |
 | Ministerio de Justicia | Nationality and justice-related procedures | https://www.mjusticia.gob.es/ |
 | Seguridad Social | Social Security affiliation and numbers | https://www.seg-social.es/ |
+| Seguridad Social electronic office / Import@ss | INSS healthcare certificate, work-status reports | https://sede.seg-social.gob.es/ |
+| Ministerio de Defensa electronic office | Guidance on counting administrative time limits only | https://sede.defensa.gob.es/ |
+| Ministerio de Política Territorial (Delegaciones del Gobierno) | Immigration-office guides; local practice of the named office only | https://mptmd.gob.es/ |
+| Ministerio del Interior | Entry, exit, return authorization | https://www.interior.gob.es/ |
+| Ministerio de Asuntos Exteriores | Consular guidance | https://www.exteriores.gob.es/ |
 | FNMT | Digital certificate | https://www.sede.fnmt.gob.es/ |
 | Cl@ve | Public administration electronic identity | https://clave.gob.es/ |
 
