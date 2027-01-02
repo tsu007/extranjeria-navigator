@@ -2,105 +2,82 @@
 
 [![CI](https://github.com/tsu007/extranjeria-navigator/actions/workflows/ci.yml/badge.svg)](https://github.com/tsu007/extranjeria-navigator/actions/workflows/ci.yml)
 
-A multilingual, source-first procedural navigator for people dealing with Spanish immigration and related administrative paperwork.
+A Claude Code skill that guides people through Spanish immigration paperwork, step by step and from official sources. It starts with Granada, and explains procedures in Spanish and English.
 
-**Release focus:** Granada pilot · Spanish source language + English explanations (V1.5).  
-**Long-term scope:** Spain-wide · Spanish / English / French / Arabic.  
-**V1 verified procedures:** student authorization extension, NIE/TIE documentation, and arraigo sociolaboral.  
-**V1.4–V1.5 additions (source-checked, not yet independently reviewed):** answering a requerimiento, after filing, proof of studies and funds, student work, after graduation, travel during an extension, and denials (orientation only).
+> **Not legal advice, and independent review is still needed.** No qualified immigration professional has reviewed this project. Rules, fees and forms change, so confirm everything with the competent authority or an *abogado/a de extranjería* before acting. Reviews and corrections are welcome.
 
-> **Independent review needed.** The V1.4–V1.5 modules were checked against official sources where possible, but no qualified immigration professional has reviewed them. Points not confirmed in the BOE are marked in each module. Confirm everything with the competent authority or a lawyer before relying on it. Reviews and corrections are welcome.
+## Example
 
-> This project provides procedural information, not legal advice. It does not create an attorney-client relationship and cannot replace advice from a qualified Spanish immigration lawyer (abogado/a de extranjería) or confirmation from the competent administration.
+> **You:** I am Moroccan. I started university in Madrid but now live in Granada. My student stay authorization is close to expiry and I need to extend it. Where do I apply?
+>
+> **Claude:** Probably not in Granada. A student stay extension is addressed to the Oficina de Extranjería of the **province that granted your initial authorization**, even if you have since moved.
+>
+> **Which province appears on your original favourable resolution?** You only need to read the province on it. Please don't share your NIE, passport number or the full document.
+>
+> *It then gives the filing window, explains that the TIE card is a separate step where you live, and lists its official sources.*
 
-## What is included
+Shortened from a [test run on 21 December 2026](docs/test-run-v1.3.md), which has the full replies.
 
-- A Claude Code skill router (`SKILL.md`).
-- A case-intake schema and structured case record.
-- A source register with official Spanish legal and administrative entry points.
-- Topic reference modules and provincial/local research framework.
-- Basic locale/disclaimer strings; maintained procedural guidance is Spanish/English only in this pilot, plus a document checklist.
-- Safety, escalation, source-verification and freshness policies.
-- A Python standard-library CLI for case validation, checklist generation and source-status auditing.
-- Sample case data, clearly marked fictional.
+## What it covers
 
-## Important legal-maintenance note
+| Topic | Status |
+|---|---|
+| Student stay extension, NIE/TIE, arraigo sociolaboral (Granada) | Checked against official sources, with scenario runs |
+| Answering a requerimiento, after filing, proof of studies and funds, student work, after graduation, travel during an extension, denials (orientation only) | Checked against official sources where possible. Points not confirmed in the BOE are marked. No scenario runs yet |
+| Other procedures and provinces | Placeholders marked `needs_review`. Do not rely on them |
 
-Spanish immigration law and administrative procedures change. The first verified release is intentionally limited to three procedures and the Granada local layer; V1.4–V1.5 add modules around the student extension. Other routes and provinces remain `needs_review`; the project does **not** claim that every route, fee, deadline, form, or local office detail has been verified. Before using a procedure-specific answer, verify the current consolidated legal text, transitional provisions, current official procedure page, form and fee with the competent authority. Each maintained procedure should record its last verification date and source URLs.
+French and Arabic are planned, not verified.
 
-Royal Decree 1155/2024 approved the current Immigration Regulation and entered into force on 20 May 2025, subject to its provisions and transitional rules. Always check the consolidated BOE text and later amendments rather than relying on this summary.
-
-## Quick start
-
-Python 3.9+; no third-party packages required. The helper works from any folder:
-
-```bash
-N=~/.claude/skills/extranjeria-navigator/src/navigator.py
-python3 $N validate-case examples/sample_case.json
-python3 $N checklist examples/sample_case.json
-python3 $N source-audit
-python3 $N case-log ~/extranjeria-cases/my-case.json --event "Submitted application" --task "Check receipt"
-python3 $N document-triage redacted-notification.txt
-```
-
-To create a private case file, copy `examples/sample_case.json` to a folder **outside** the skill (for example `~/extranjeria-cases/`) and replace the fictional values. Set `procedure` (`student_extension`, `tie_card`, `arraigo_sociolaboral`, `job_search_residence`, `return_authorization`) to get that dossier's checklist. `case-log` refuses to write inside the skill folder, so personal data is never shared or committed with it. Do not commit personal documents, passport numbers, NIEs, addresses, or sensitive case details to a public repository.
-
-## Tests
-
-The latest scenario run, with replies, scorecards and open review points, is in [docs/test-run-v1.3.md](docs/test-run-v1.3.md). It still needs review by a qualified immigration professional.
-
-```bash
-python3 -m unittest discover -s tests
-```
-
-The automated tests cover the CLI and file integrity: JSON validity, schema and locale consistency, checklists matching their dossiers, table formatting, files named in `SKILL.md`, source-audit freshness and domain checks. They do **not** test legal correctness. The scenario reviews in `tests/acceptance-cases.md` and `tests/three-case-validation.md` remain manual.
-
-## Suggested Claude Code installation
+## Install
 
 ```bash
 git clone https://github.com/tsu007/extranjeria-navigator.git ~/.claude/skills/extranjeria-navigator
 ```
 
-Or copy this project directory into a Claude Code skill directory, for example:
+For a single project, put it in `.claude/skills/extranjeria-navigator/` instead. Then ask for it by name in Claude Code.
 
-- User-level: `~/.claude/skills/extranjeria-navigator/`
-- Project-level: `.claude/skills/extranjeria-navigator/`
+## What it won't do
 
-Then invoke it explicitly in Claude Code. The skill is not designed to run on every prompt.
+- Promise that you qualify, or predict an outcome.
+- Invent deadlines, fees, forms or appointment availability.
+- Submit applications or contact authorities for you.
+- Replace a lawyer. It refers you to one for denials, appeals, asylum, expulsion, detention, criminal records, minors, family separation, imminent deadlines or a disputed status.
 
-## Product boundaries
+## Command-line helper
 
-This is a navigation aid, not an automated legal decision system. It must not:
-- guarantee eligibility or outcomes;
-- invent deadlines, fees, forms, appointment availability or office practices;
-- infer a legal route from incomplete facts;
-- submit applications or contact authorities;
-- draft or recommend an appeal strategy without highlighting the need for qualified legal review;
-- treat an administrative portal, a forum post or a private website as a substitute for legislation.
+Python 3.9+, no other packages. It works from any folder:
 
-For denials, appeals, asylum/international protection, expulsion, detention, criminal-record complications, minors, family separation, imminent deadlines, or disputed status, escalate to qualified legal assistance promptly.
+```bash
+N=~/.claude/skills/extranjeria-navigator
+python3 $N/src/navigator.py checklist $N/examples/sample_case.json
+```
 
-## Advanced local helpers
+| Command | What it does |
+|---|---|
+| `validate-case FILE` | Checks a case file against the schema |
+| `checklist FILE` | Prints the document checklist for the case's `procedure` |
+| `case-log FILE --event "…" --task "…"` | Adds a dated event and an optional task to your case file |
+| `document-triage FILE` | Finds notification, denial or appeal keywords and dates in **redacted plain text**. It does not read PDFs, check deadlines or identify legal remedies |
+| `source-audit` | Flags dossiers older than 90 days and URLs outside the official domains. `--strict` exits with status 1 |
 
-- `case-log` appends a dated event and optional open task to the supplied local JSON case file, then re-validates it. It writes atomically and refuses paths inside the skill folder. Keep that file private and out of version control.
-- `document-triage` scans **redacted plain text only** for selected notification/denial/appeal/closure keywords and date-like strings (numeric, ISO, and Spanish/English/French written dates), with or without accents. It warns, without printing them, if NIE/DNI/IBAN-like identifiers remain. It does not interpret PDFs, verify deadlines, or determine legal remedies. It is a prompt for human review, not a legal classifier.
-- `source-audit` checks each pilot dossier for a verification date (flagging dossiers older than 90 days, or `--max-age-days`), official URLs on the domains in `sources/allowed-domains.txt`, and placeholder status labels. `--strict` exits with status 1 on findings.
+To get a specific checklist, set `procedure` in the case file to one of: `student_extension`, `tie_card`, `arraigo_sociolaboral`, `job_search_residence`, `return_authorization`.
 
+**Keep your case private.** Copy `examples/sample_case.json` to a folder outside the skill, such as `~/extranjeria-cases/`. Never commit passport numbers, NIEs, addresses or personal documents to a public repository.
 
-## Release status and scope discipline
+## Tests
 
-- Pilot jurisdiction: Granada, Andalucía.
-- Verified modules: student authorization extension; NIE/TIE distinction and TIE card process; arraigo sociolaboral.
-- Added in V1.4–V1.5: seven student-journey and notification modules. Points not confirmed in the BOE are marked in each module and in `sources/verification-log.md`. No scenario run has been done on them yet.
-- Other topic files are placeholders and must not be used as authoritative procedural guidance.
-- User-facing procedural explanations: Spanish and English only in this release. French and Arabic are roadmap languages, not verified translations yet.
-- The three core scenarios and TIE appointment-conflict regression are manually scored in `tests/three-case-validation.md`. These are specification-level tests, not automated live Claude Code runs.
-- Coverage was expanded in V1.4–V1.5 before independent review. The new modules, and actual skill transcripts using them, still need to be independently reviewed to confirm the routing and legal explanations.
+```bash
+python3 -m unittest discover -s tests
+```
+
+They check the tool and its files, **not legal correctness**. The scenario reviews in [`tests/`](tests/) are done by hand.
 
 ## Contributing
 
-Corrections from people who work with Spanish immigration procedures are the most valuable contribution. Open an issue or pull request that names the official source (BOE, Ministry information sheet, Policía Nacional or Sede Electrónica page) and the date you checked it. Never include personal case details. Run `python3 -m unittest discover -s tests` before a pull request.
+Corrections from people who work with these procedures help most. Open an issue or pull request naming the official source (BOE, Ministry sheet, Policía Nacional or Sede Electrónica) and the date you checked it. Never include personal case details.
+
+See [SPECIFICATION.md](SPECIFICATION.md) for the design, [sources/](sources/) for the source register and [CHANGELOG.md](CHANGELOG.md) for changes.
 
 ## License
 
-[MIT](LICENSE). The licence covers this project's text and code. It does not make any statement in it legal advice.
+[MIT](LICENSE)
